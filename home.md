@@ -1,6 +1,6 @@
-致力于终极解决您需要的 国外/美国/美区/日本/韩国/新加坡/apple id 方案
+#### 致力于终极解决您需要的 国外/美国/美区/日本/韩国/新加坡/apple id 方案
 
-有时候拥有一个国外的苹果id非常有必要，比如想玩一些游戏（恰恰没有在国内appstore商店上架），如TFT云顶之奕，LOL国际服，PUBG，shadowrocket，quantumult X等等，就需要一个外区的appleid账号用于下载或者更新游戏。
+##### 有时候拥有一个国外的苹果id非常有必要，比如想玩一些游戏（恰恰没有在国内appstore商店上架），如TFT云顶之奕，LOL国际服，PUBG，shadowrocket，quantumult X等等，就需要一个外区的appleid账号用于下载或者更新游戏。
 
 # 每天免费分享美区appleid
 账号1`xltzn11@163.com`
@@ -9,4 +9,4 @@
 账号2`dfbjr73@163.com`
 密码`Aq112211`
 
-如果apple id被锁，不能用请加QQ群 `955486483` 获取最新apple id
+#### 如果apple id被锁，不能用请加QQ群 `955486483` 获取最新apple id
