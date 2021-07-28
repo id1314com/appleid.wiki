@@ -9,8 +9,12 @@
 账号2`dfbjr73@163.com`
 密码`Aq112211`
 
+分享不易，好用请点击右上角star ![star](https://z3.ax1x.com/2021/07/28/W72y8I.png)
+
 #### 如果apple id被锁，不能用请加QQ群 `955486483` 获取最新apple id
 
 [美区appleid独享账号购买地址](https://buy.id1314.com/)
 
 [shadowrocket小火箭账号购买地址](https://buy.id1314.com/)
+
+
