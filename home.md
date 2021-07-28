@@ -10,3 +10,7 @@
 密码`Aq112211`
 
 #### 如果apple id被锁，不能用请加QQ群 `955486483` 获取最新apple id
+
+[美区appleid独享账号购买地址](https://buy.id1314.com/)
+
+[shadowrocket小火箭账号购买地址](https://buy.id1314.com/)
