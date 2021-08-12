@@ -13,6 +13,9 @@
 
 #### 要验证码请加QQ群 `955486483` ，还能获取最新apple id
 
+[shadowrocket小火箭账号免费分享下载 使用教程](https://github.com/id1314com/appleid/wiki/shadowrocket%E5%B0%8F%E7%81%AB%E7%AE%AD%E8%B4%A6%E5%8F%B7%E5%85%8D%E8%B4%B9%E5%88%86%E4%BA%AB%E4%B8%8B%E8%BD%BD-%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B)
+
+
 [美区appleid独享账号购买地址](https://buy.id1314.com/)
 
 [shadowrocket小火箭账号购买地址](https://buy.id1314.com/)
