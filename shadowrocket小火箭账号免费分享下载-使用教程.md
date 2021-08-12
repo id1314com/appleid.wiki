@@ -6,9 +6,9 @@
 
 * `shadowrocket`小火箭软件是一款优秀的软件，可惜只能使用一些外区appleid账号才能下载使用，这里给大家免费分享一个美区appleid账号供下载shadowrocket小火箭使用，记得使用完毕请退出登录。
 
-> 账号1：```cyawww@163.com``` 密码：`ID1314.com`（要获取验证码到网站 [www.id1314.com](www.id1314.com) 加qq群立马获取）
+> 账号1：```cyawww@163.com``` 密码：`ID1314.com`（要获取验证码到网站 <a href="https://www.id1314.com" target="_blank" rel="noopener">id1314.com</a> 加qq群立马获取）
 
-> 账号2：`iiiaak@163.com` 密码：`ID1314.com`（要获取验证码到网站 [www.id1314.com](www.id1314.com) 加qq群立马获取）
+> 账号2：`iiiaak@163.com` 密码：`ID1314.com`（要获取验证码到网站 <a href="https://www.id1314.com" target="_blank" rel="noopener">id1314.com</a>  加qq群立马获取）
 
 ***
 
