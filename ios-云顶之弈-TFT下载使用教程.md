@@ -4,8 +4,7 @@
 2. 美区apple id账号
 3. 云顶之弈(TFT)拳头账号
 ### 教程开始
-1. 
-1. 
+<a href="https://id1314.com/" target="_blank" rel="noopener">https://id1314.com/</a>
 
 
 
