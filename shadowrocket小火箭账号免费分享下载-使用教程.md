@@ -9,6 +9,7 @@
 > 账号1：```cyawww@163.com``` 密码：`ID1314.com`（验证码加qq群 955486483免费立马获取）
 
 > 账号2：`iiiaak@163.com` 密码：`ID1314.com`（验证码加qq群 955486483免费立马获取）
+
 ***
 
 
@@ -17,26 +18,39 @@
 > [1. 首先打开手机的蓝色App Store软件](#)
 <img src="https://bolg.id1314.com/wp-content/uploads/2021/08/1628697500-iShot2021-08-11-23.43.35-670x239.png"  width="400" />
 
+***
+
+
 > [2. 点击右上角个人中心](#)
 
 <img src="https://id1314.com/wp-content/uploads/2021/08/1628697502-iShot2021-08-11-23.45.04-670x219.png"  width="400" />
 
 
+***
+
 > [3.个人中心页面下拉到底，找到退出登录](#)
 
 <img src="https://id1314.com/wp-content/uploads/2021/08/1628697504-iShot2021-08-11-23.46.59-670x675.png"  width="400" />
+
+***
 
 > [4.点击退出登录，退出你自己的账号](#)
 
 <img src="https://id1314.com/wp-content/uploads/2021/08/1628697508-iShot2021-08-11-23.49.58-670x407.png"  width="400" />
 
+***
+
 > [5.登录本网站共享的/你自己的国外/美区/日本/香港 appstore账号,要购买过shadowrocket小火箭的才行](#)
 
 <img src="https://id1314.com/wp-content/uploads/2021/08/1628697511-iShot2021-08-11-23.51.29-670x410.png"  width="400" />
 
+***
+
 > [6. 加入需要获取验证码，就点击获取验证码](#)
 
 <img src="https://id1314.com/wp-content/uploads/2021/08/1628697514-iShot2021-08-11-23.53.39-670x561.png"  width="400" />
+
+***
 
 > [7. 下载你想要的软件即可，记得下载完毕务必退出登录](#)
 
